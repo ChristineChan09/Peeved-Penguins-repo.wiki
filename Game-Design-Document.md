@@ -22,13 +22,13 @@ This is the repo for my game, Peeved Penguins, which is a clone of Angry Birds.
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The goal is to stop seals from stealing penguin eggs by launching penguins in the air, through a catapult, to knock over ice structures that the seals are hiding in.  
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+This game is a turn based, single player game. It doesn't have social aspects, per se, but it encourages discussion and comparison through competition. The game spawns a nearly infinite number of penguins, even after the initial goal of knocking over the ice structures has been completed. Pressing the restart button will rewind the game back to the beginning. 
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+Requirements for each level include the ice structures, the seal enemies, the penguin protagonists, and the catapult. The "menacing" bear and the cheering penguins are background decoration to make the game a little nicer looking and are not absolutely necessary. The ice structures will vary from one level to the next in order to make the game more challenging.
 
 [Back to top ^](#)
 
@@ -37,10 +37,10 @@ This is the repo for my game, Peeved Penguins, which is a clone of Angry Birds.
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Describe each screen in your game, from the main menu to the gameplay screen to your high score screen and anything in between. Are there any screens you could remove from your MVP? For example, what if there was no main menu and players started immediately at the gameplay? Mark this nice to have screens with "(after MVP)".
 
 #### Controls/Input
-[describe the control scheme used in the game]
+This is a single touch game, controlled by the user's finger. The user draws back the catapult by moving their finger back in a continuous motion. 
 
 #### Classes/SKS
 * Classes
@@ -53,7 +53,10 @@ This is the repo for my game, Peeved Penguins, which is a clone of Angry Birds.
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+This is the section that should get updated the most often. You will be keeping track of what tasks you plan on completing each week. If you're new to projects this long, you will have to make best guesses as to how long things will take.
+
+Before ordering your tasks on a week by week basis, first list every task on your plate. This should include everything you've listed in your GDD that will be in your MVP and all the non-technical work your game requires.
+For every task, estimate how many days it will take. If you think it will take less than a day, round up to a day.
 
 #### Week 1
 _planing your game_
