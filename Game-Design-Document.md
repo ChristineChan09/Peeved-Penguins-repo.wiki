@@ -37,8 +37,6 @@ Requirements for each level include the ice structures, the seal enemies, the pe
 ### Technical
 
 #### Scenes
-* Describe each screen in your game, from the main menu to the gameplay screen to your high score screen and anything in between. Are there any screens you could remove from your MVP? For example, what if there was no main menu and players started immediately at the gameplay? Mark this nice to have screens with "(after MVP)".
-
 There aren't any screens that could be removed from the MVP because there are only two screens. There is a main screen with a play button. Pressing play then takes players to the game screen. "After MVP" it would be nice to have more than one level. The game is not very challenging at the moment.
 
 #### Controls/Input
@@ -62,24 +60,24 @@ For every task, estimate how many days it will take. If you think it will take l
 
 #### Week 1
 _planing your game_
-* [goals for the week]
-
+Build a bear and put it in its own .sks file. Add two images, the bear body with no arm and a separate arm image that will move. Set the anchor point of the arm in order to rotate it. Create custom rotation for the arm, add a timeline and set it to loop continuously. Create a penguin.sks file and make it physics enabled. Access the penguin with MSReferenceNode.swift. Create the seal and set the physics body. Keep project neat by moving game objects into their own folder. 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
-
+Add a MainScene.sks file. Create a play button and set the custom class to MSButtonNode. Modify GameViewController.swift so that the new main menu will load first. Create MainScene.swift file to actually access the play button. Connect MainScene.swift and MainScene.sks. Add a catapult and a separate catapult arm. Modify GameScene.swift to connect the catapult arm and spawn penguins, which can be launched into the air. Enable ground physics so that the penguins will fly across the screen. 
+Drag in different ice blocks to create ice structures. In order to knock over the ice blocks, they must have physics bodies. Set body type to bounding rectangle. Add a camera and assign it to the scene. Set a target for the camera to follow, the penguin, in this case. The camera should now follow the penguin and you can finally see the ice block smashing action for yourself. The camera will move outside of the game scene unless we clamp camera scrolling. First working build of the game built!
 #### Week 3
-* [goals for the week]
+Add a restart button, set custom class to MSButtonNode, and parent to camera. Connect the catapult and catapult arm with joints. Use SKPhysicsJointPin to do this. If the player starts touching the catapultArm, create a springJoint between a touchNode and the catapultArm so the they can pull the catapult back. Dynamically creating a spring joint so that when the player lets go of the catapult arm, the joint is destroyed, which will release the catapult arm and sets everything in motion. Replace the default touchesBegan() method. Implement the touchedMoved method so that the touchNode is tracking the player's touch, allowing them to pull back the catapult arm.
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Once the player releases their touch, the touchJoint needs to be severed, which will release the joint holding the catapult arm and touchNode. Use the touchesEnded method and add it to the GameScene class. The catapult arm is now working! Pin the penguin to the GameScene class. This will spawn a penguin and pin it to the bucket area of the catapult arm. Fine-tune the physics simulation so that you find the balance between what's fun and what's realistic. Add meaningful collisions between the seals and any other object in the game. Use CategoryBitMask so that you're informed whenever anything collides with a seal, even another seal. Use the collisionImpulse property to see how hard the seal was hit and if it should be removed from the scene. Add the dieSeal method to remove the seal. 
+
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+Add particle effects. Add some code to the dieSeal method to enable a smoke effect whenever a seal is eliminated. Add sound effects with playSoundFileNamed SKAction. Add a little background to make the game look nicer. Animate some penguins to sit around the catapult and jump up and down. Desynchronize the actions so that all the penguins are not jumping at the same time. After the penguin flies off, make the camera scroll back to the catapult. Add some code to the camera clamp in update and reset the camera in touchesBegan. 
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+The game is finished! While it lacks polish, it's at least fully playable. Add at least two more levels before submitting to the App Store. 
 
 [Back to top ^](#)
