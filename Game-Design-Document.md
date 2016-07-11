@@ -22,7 +22,7 @@ This is the repo for my game, Peeved Penguins, which is a clone of Angry Birds.
 ### Game Design
 
 #### Objective
-The goal is to stop seals from stealing penguin eggs by launching penguins in the air, through a catapult, to knock over ice structures that the seals are hiding in.  
+The goal is to protect penguin eggs and stop seals from stealing them. The user uses a catapult to launch penguins in the air and tries to knock down ice structures, which the seals are hiding in. 
 
 #### Gameplay Mechanics
 This game is a turn based, single player game. It doesn't have social aspects, per se, but it encourages discussion and comparison through competition. The game spawns a nearly infinite number of penguins, even after the initial goal of knocking over the ice structures has been completed. Pressing the restart button will rewind the game back to the beginning. 
@@ -38,6 +38,8 @@ Requirements for each level include the ice structures, the seal enemies, the pe
 
 #### Scenes
 * Describe each screen in your game, from the main menu to the gameplay screen to your high score screen and anything in between. Are there any screens you could remove from your MVP? For example, what if there was no main menu and players started immediately at the gameplay? Mark this nice to have screens with "(after MVP)".
+
+There aren't any screens that could be removed from the MVP because there are only two screens. There is a main screen with a play button. Pressing play then takes players to the game screen. "After MVP" it would be nice to have more than one level. The game is not very challenging at the moment.
 
 #### Controls/Input
 This is a single touch game, controlled by the user's finger. The user draws back the catapult by moving their finger back in a continuous motion. 
